@@ -23,7 +23,7 @@ const projects = [
   {
     id: 2,
     title: 'Portfolio Website',
-    category: 'Expertise and IT Expirience',
+    category: 'Expertise and IT Experience',
     desc: '',
     longDesc: 'This website showcases my skills, experience, and projects in Information Technology and Graphic Design. It highlights my work in System Analysis, Quality Assurance, Business Analysis, UI Prototyping, and visual design, reflecting my passion for technology, creativity, and continuous learning.',
     tools: ['VS Code', 'CSS', 'JavaScript', 'HTML'],
