@@ -64,6 +64,22 @@ nav ul a.active::after{content:'';position:absolute;left:0;bottom:0;width:100%;h
 .visual-box .circle{position:absolute;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,var(--purple),transparent 70%);opacity:.35}
 .visual-box .text{font-size:2rem;font-weight:700;color:var(--purple);z-index:1;letter-spacing:2px}
 
+/* Experience */
+.experience{padding:60px 0}
+.timeline{position:relative;max-width:800px;margin:0 auto}
+.timeline::before{content:'';position:absolute;left:20px;top:0;bottom:0;width:2px;background:var(--border)}
+.timeline-item{position:relative;padding-left:60px;margin-bottom:30px}
+.timeline-item:last-child{margin-bottom:0}
+.timeline-marker{position:absolute;left:12px;top:4px;width:18px;height:18px;border-radius:50%;background:var(--purple);border:3px solid var(--bg);box-shadow:0 0 0 2px var(--purple);z-index:1}
+.timeline-content{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:20px;transition:transform .2s}
+.timeline-content:hover{transform:translateX(4px)}
+.timeline-date{color:var(--purple);font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px}
+.timeline-content h3{font-size:1.1rem;margin-bottom:4px;color:var(--text)}
+.timeline-company{color:var(--muted);font-size:.9rem;margin-bottom:10px}
+.timeline-content p{color:var(--muted);font-size:.9rem;line-height:1.6;margin-bottom:12px}
+.timeline-skills{display:flex;flex-wrap:wrap;gap:8px}
+.timeline-skills span{padding:4px 10px;background:var(--bg);border:1px solid var(--border);border-radius:999px;font-size:.7rem;color:var(--purple)}
+
 /* Projects */
 .projects{padding:60px 0}
 .proj-label{color:var(--purple);text-align:center;font-size:.85rem;letter-spacing:1px;text-transform:uppercase;margin-bottom:8px}
@@ -144,6 +160,10 @@ footer{border-top:1px solid var(--border);padding:40px 0;margin-top:40px}
   nav ul.open{display:flex}
   .nav-toggle{display:block}
   .visual-box{height:260px}
+  .timeline::before{left:12px}
+  .timeline-item{padding-left:40px}
+  .timeline-marker{left:4px;width:14px;height:14px}
+  .timeline-content{padding:16px}
 }
 
 /* From Uiverse.io by KhaledMatalkah */ 
