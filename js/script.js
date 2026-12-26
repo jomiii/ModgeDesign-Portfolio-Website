@@ -13,14 +13,14 @@ const projects = [
     tools: ['Illustrator', 'Photoshop', 'Canva'],
     // Custom buttons - each project can have different buttons
     buttons: [
-      { label: 'View Details', url: '#', type: 'primary', modal: true },
+      { label: 'View Details', url: '#', type: 'secondary', modal: true },
       //{ label: 'View Behance Portfolio', url: 'https://www.behance.net/jomroberto/projects', type: 'secondary', target: '_blank' },
-      { label: 'View Portfolio', url: 'https://modgedesign.my.canva.site/md', type: 'secondary', target: '_blank' }
+      { label: 'View Portfolio', url: 'https://modgedesign-graphic-design-portfoli.vercel.app', type: 'primary', target: '_blank' }
     ],
     images: ['assets/images/projects/project1.png'],
     thumbnail: 'assets/images/projects/project1.png'
   },
-  {
+  /*{
     id: 2,
     title: 'Portfolio Website',
     category: 'Expertise and IT Experience',
@@ -33,7 +33,7 @@ const projects = [
     ],
     images: ['assets/images/projects/project2.png'],
     thumbnail: 'assets/images/projects/project2.png'
-  },
+  }, */
   /*{
     id: 3,
     title: 'Promotional Graphics',
@@ -118,6 +118,8 @@ document.querySelectorAll('.acc-header').forEach(h => {
 // ============================================
 const projGrid = document.getElementById('project-grid');
 function renderProjects() {
+  const single = projects.length === 1;
+  if (single) projGrid.classList.add('single'); else projGrid.classList.remove('single');
   projGrid.innerHTML = projects.map(p => {
     const thumb = p.thumbnail || p.images[0] || '';
     const thumbHTML = thumb
@@ -134,7 +136,7 @@ function renderProjects() {
     }).join('');
     
     return `
-      <div class="project-card">
+      <div class="project-card${single ? ' single' : ''}">
         <div class="project-thumb">${thumbHTML}</div>
         <div class="project-info">
           <h3>${p.title}</h3>
